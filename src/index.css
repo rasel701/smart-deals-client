@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark, cupcake;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-semibold px-6 py-2 rounded-full shadow-md hover:opacity-90 transition-all duration-300;
+}
