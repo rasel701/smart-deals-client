@@ -1,16 +1,86 @@
-# React + Vite
+# 🌟 Smart Deals - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Smart Deals** is a modern **React.js frontend** for a bidding platform where users can explore products, place bids, and manage their account securely.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Demo
+Netlify-https://velvety-semolina-ed6fe6.netlify.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Product Listing** — Browse all available products.
+- **Bid Management** — Place bids, view highest bids, and track your bidding history.
+- **User Authentication** — Login and register using **Firebase Authentication**.
+- **Responsive UI** — Fully responsive with **Tailwind CSS** and **DaisyUI**.
+- **Alerts & Notifications** — Uses **SweetAlert2** for interactive notifications.
+- **Routing** — Seamless navigation with **React Router v7**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+| React | Tailwind CSS | DaisyUI | Firebase |
+|-------|--------------|---------|---------|
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45"/> | <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45"/> | <img src="https://raw.githubusercontent.com/saadeghi/daisyui/master/assets/logo.svg" width="45"/> | <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="45"/> |
+
+Other Dependencies:  
+- axios  
+- react-loading-indicators  
+- lucide-react  
+- sweetalert2  
+- @tailwindcss/vite  
+
+---
+
+
+
+---
+
+## ⚙️ Installation & Setup
+
+1️⃣ Clone the repository
+```bash
+git clone https://github.com/rasel701/smart-deals-client.git
+```
+
+2️⃣ Install dependencies
+```bash
+npm install
+```
+
+3️⃣ Create a `.env` file in the root:
+
+```
+VITE_AUTHDOMAIN=
+VITE_PROJECTID=
+VITE_STORAGEBUCKET=
+VITE_APIKEY=
+VITE_MESSAGINGSENDERID=
+VITE_APPID=
+```
+
+4️⃣ Start the development server
+```bash
+npm run dev
+```
+
+---
+
+## 🔐 Authentication
+
+- Firebase Authentication is used to register and login users.
+- Protect sensitive routes using Firebase ID token verification.
+
+---
+
+## 👨‍💻 Developer
+
+**Rasel Mia**  
+📧 Email: rasel708211@gmail.com
+
+---
+
+⭐ _If you like this project, please star the repository!_
